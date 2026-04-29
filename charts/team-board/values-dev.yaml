@@ -1,7 +1,7 @@
 # prod는 정확한 버전과 충분한 리소스
 image:
   repository: nginx
-  tag: "1.2.0"           # prod는 정확한 버전 명시
+  tag: "1.27.0"          # prod는 정확한 버전 명시
   pullPolicy: IfNotPresent
 
 replicaCount: 3
